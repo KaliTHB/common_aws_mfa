@@ -20,8 +20,8 @@ MFA_SERIAL="arn:aws:iam::983637169828:mfa/tmc_user"
 DURATION_SECONDS="43200"
 
 # Replace these placeholders with your IAM user's long-term credentials.
-BASE_ACCESS_KEY="AKIA6KBKYC2SICZ26EC7"
-BASE_SECRET_KEY="X8LPN0qTHY83ajtZSPd56CdosAbYHdJFxiqzxCGb"
+BASE_ACCESS_KEY="XX"
+BASE_SECRET_KEY="XX"
 
 MFA_CODE="${1:-}"
 
