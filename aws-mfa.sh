@@ -32,8 +32,10 @@ if [[ -z "$BASE_ACCESS_KEY" || -z "$BASE_SECRET_KEY" || ! "$MFA_CODE" =~ ^[0-9]{
 fi
 
 # Use the manually entered long-term IAM user keys for this STS request.
-export AWS_ACCESS_KEY_ID="$BASE_ACCESS_KEY"
-export AWS_SECRET_ACCESS_KEY="$BASE_SECRET_KEY"
+#export AWS_ACCESS_KEY_ID="$BASE_ACCESS_KEY"
+#export AWS_SECRET_ACCESS_KEY="$BASE_SECRET_KEY"
+export AWS_ACCESS_KEY_ID="AKIA6KBKYC2SICZ26EC7"
+export AWS_SECRET_ACCESS_KEY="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"
 unset AWS_SESSION_TOKEN
 export AWS_DEFAULT_REGION="$REGION"
 
