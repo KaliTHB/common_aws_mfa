@@ -2,6 +2,8 @@
 # Source this file:  source ./aws-mfa.sh
 # Prompts for long-term IAM user keys and an MFA code without saving them to disk.
 # On success, exports temporary STS credentials into the current shell.
+# AKIA6KBKYC2SICZ26EC7
+# X8LPN0qTHY83ajtZSPd56CdosAbYHdJFxiqzxCGb
 
 if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
   echo "Please source this script so credentials remain in your current shell:"
@@ -12,7 +14,7 @@ fi
 set +x 2>/dev/null  # Avoid accidentally echoing secrets if shell tracing was enabled.
 
 REGION="ap-south-1"
-MFA_SERIAL="arn:aws:iam::983637169828:mfa/kali"
+MFA_SERIAL="arn:aws:iam::983637169828:mfa/tmc_user"
 DURATION_SECONDS="43200"
 
 printf 'AWS Access Key ID: '
