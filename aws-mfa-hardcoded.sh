@@ -16,12 +16,12 @@ fi
 set +x 2>/dev/null
 
 REGION="ap-south-1"
-MFA_SERIAL="arn:aws:iam::983637169828:mfa/kali"
+MFA_SERIAL="arn:aws:iam::983637169828:mfa/tmc_user"
 DURATION_SECONDS="43200"
 
 # Replace these placeholders with your IAM user's long-term credentials.
-BASE_ACCESS_KEY="REPLACE_WITH_IAM_ACCESS_KEY_ID"
-BASE_SECRET_KEY="REPLACE_WITH_IAM_SECRET_ACCESS_KEY"
+BASE_ACCESS_KEY="AKIA6KBKYC2SICZ26EC7"
+BASE_SECRET_KEY="X8LPN0qTHY83ajtZSPd56CdosAbYHdJFxiqzxCGb"
 
 MFA_CODE="${1:-}"
 
