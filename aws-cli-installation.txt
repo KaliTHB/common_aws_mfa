@@ -1,0 +1,36 @@
+AWS CLI v2 Installation on Ubuntu 24.04
+
+1. Install required packages
+
+sudo apt update
+sudo apt install -y curl unzip
+
+2. Download AWS CLI v2
+
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+
+3. Extract and install
+
+unzip awscliv2.zip
+sudo ./aws/install
+
+4. Verify installation
+
+aws --version
+
+5. Configure AWS credentials (only if approved by your security team)
+
+aws configure
+
+6. Verify AWS identity
+
+aws sts get-caller-identity
+
+7. Test AWS CodeCommit repository access
+
+aws codecommit get-repository \
+  --repository-name sync_custom_scripts \
+  --region ap-south-1
+
+Note:
+For an on-premises Jenkins server, avoid storing permanent AWS access keys locally unless approved. Consider IAM Roles Anywhere or another approved temporary-credential method.
